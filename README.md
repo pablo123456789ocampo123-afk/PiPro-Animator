@@ -38,4 +38,4 @@ Independently developed by Agustín, with AI-assisted development.
 
 Inspired by Pivot Animator 5.
 
-**Thank
+**Thanks for reading**
